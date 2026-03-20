@@ -1,7 +1,7 @@
 // gomodjail:confined
 module github.com/lima-vm/lima
 
-go 1.23.0
+go 1.24
 
 require (
 	al.essio.dev/pkg/shellescape v1.6.0
@@ -24,7 +24,7 @@ require (
 	github.com/google/go-cmp v0.7.0
 	github.com/google/yamlfmt v0.17.2
 	github.com/invopop/jsonschema v0.13.0
-	github.com/lima-vm/go-qcow2reader v0.6.0
+	github.com/lima-vm/go-qcow2reader v0.7.1
 	github.com/lima-vm/sshocker v0.3.8 // gomodjail:unconfined
 	github.com/mattn/go-isatty v0.0.20
 	github.com/mattn/go-shellwords v1.0.12
